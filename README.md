@@ -120,7 +120,7 @@ Configuration class for customizing QueryWrapper behavior.
 > Query news created in October 2024
 
 ```sql
--- curl '/news?createdAt=2024-10-01~2024-11-01'
+-- curl '/news?created_at=2024-10-01~2024-11-01'
 SELECT * FROM news
 WHERE `created_at` BETWEEN '2024-10-01' AND '2024-11-01';
 ```
